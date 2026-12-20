@@ -1,3 +1,7 @@
+<img width="1832" height="887" alt="Screenshot 2026-12-21 013052" src="https://github.com/user-attachments/assets/3c4e314a-5839-4d96-a07f-ffe6f257510a" />
+<img width="1795" height="803" alt="Screenshot 2026-12-21 013234" src="https://github.com/user-attachments/assets/070bc50d-0754-4245-854b-9dcbb1656c25" />
+<img width="1667" height="872" alt="Screenshot 2026-12-21 013246" src="https://github.com/user-attachments/assets/2feb1a0c-c196-4d0e-9ea6-7ff16cecc35f" />
+<img width="1667" height="438" alt="Screenshot 2026-12-21 013302" src="https://github.com/user-attachments/assets/d3efd4ce-b6b9-44b9-9b7f-4c8d28e1cc80" />
 # TaskFlow — MERN Stack Task Manager
 
 TaskFlow is a full-stack task management web application built with the MERN stack (MongoDB, Express.js, React, and Node.js) as part of the Frigga Cloud Labs Software Intern technical assessment. It lets users create, view, update, delete, and filter tasks with persistent storage in MongoDB Atlas.
